@@ -1,0 +1,24 @@
+{
+  "name": "playwright-framework-template",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Playwright test framework layout: a stable suite and a sprint suite, criticality tiers, page objects, saved login state and a CI pipeline.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint:tags": "node scripts/check-tags.mjs",
+    "test": "playwright test --project stable",
+    "test:c0": "playwright test --project stable --grep @C0",
+    "test:c1": "playwright test --project stable --grep \"@C0|@C1\"",
+    "test:sprint": "playwright test --project sprint",
+    "promote": "node scripts/promote.mjs",
+    "report": "allure generate allure-results --output allure-report --name playwright-framework-template"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "allure": "^3.34.1",
+    "allure-playwright": "^3.16.0",
+    "typescript": "^7.0.2"
+  }
+}
