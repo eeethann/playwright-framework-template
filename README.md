@@ -2,6 +2,8 @@
 
 [![Tests](https://github.com/eeethann/playwright-framework-template/actions/workflows/tests.yml/badge.svg)](https://github.com/eeethann/playwright-framework-template/actions/workflows/tests.yml)
 
+[Latest test report](https://eeethann.github.io/playwright-framework-template/)
+
 A Playwright test framework layout in TypeScript, with a working suite of 28 tests against the
 public demo shop at [saucedemo.com](https://www.saucedemo.com).
 
